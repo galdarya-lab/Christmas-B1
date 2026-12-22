@@ -1,0 +1,619 @@
+{
+  "title": "THE MIDNIGHT BOOKSHOP",
+  "subtitle": "A Christmas Mystery",
+  "level": "B1 / OGE-style practice",
+  "audience": "12–16",
+  "language": "en-GB",
+  "chapter_count": 5,
+  "task_count": 8,
+  "secret_words_by_chapter": [
+    "FUTURE",
+    "EVERY",
+    "CHANGES",
+    "CHOICE",
+    "THE"
+  ],
+  "final_phrase": "EVERY CHOICE CHANGES THE FUTURE",
+  "chapters": [
+    {
+      "id": 1,
+      "name": "The Voices of Winterbrook",
+      "focus": "Listening",
+      "background": "assets/backgrounds/01_christmas_archive_listening.webp",
+      "fragment": "FUTURE",
+      "task_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "The Missing Bookshop",
+      "focus": "Reading",
+      "background": "assets/backgrounds/02_old_library_reading.webp",
+      "fragment": "EVERY",
+      "task_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "The Broken Christmas Clock",
+      "focus": "Grammar",
+      "background": "assets/backgrounds/03_clock_tower_grammar.webp",
+      "fragment": "CHANGES",
+      "task_ids": [
+        "G1"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "The Secret Message",
+      "focus": "Word Formation",
+      "background": "assets/backgrounds/04_hidden_room_vocabulary.webp",
+      "fragment": "CHOICE",
+      "task_ids": [
+        "V1"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "The Final Decision",
+      "focus": "Speaking",
+      "background": "assets/backgrounds/05_the_keeper_speaking.webp",
+      "fragment": "THE",
+      "task_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "tasks": {
+    "L1": {
+      "type": "match_speakers",
+      "title": "Strange Events in Winterbrook",
+      "instructions": "Listen to five people talking about unusual experiences on Christmas Eve. Match speakers A–E with statements 1–6. There is ONE extra statement.",
+      "audio": "assets/audio/listening/01_strange_christmas_stories.mp3",
+      "speakers": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "statements": [
+        {
+          "id": 1,
+          "text": "A familiar place looked completely different from the day before."
+        },
+        {
+          "id": 2,
+          "text": "An unexplained sound made someone change their plans."
+        },
+        {
+          "id": 3,
+          "text": "Something mysterious happened to a piece of evidence."
+        },
+        {
+          "id": 4,
+          "text": "An unexpected problem helped a family enjoy Christmas differently."
+        },
+        {
+          "id": 5,
+          "text": "An ordinary Christmas present contained a strange warning."
+        },
+        {
+          "id": 6,
+          "text": "An unknown person behaved strangely at a Christmas market."
+        }
+      ],
+      "answers": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "extra_statement_id": 6
+    },
+    "L2": {
+      "type": "single_choice",
+      "title": "The Mysterious Witness",
+      "instructions": "Listen to an interview with Mr Hill, the owner of a bakery in Winterbrook. Choose the correct answer: A, B, C or D.",
+      "audio": "assets/audio/listening/02_mr_hill_interview.mp3",
+      "questions": [
+        {
+          "id": 1,
+          "text": "How long has Mr Hill owned his bakery?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Eight years"
+            },
+            {
+              "id": "B",
+              "text": "Twelve years"
+            },
+            {
+              "id": "C",
+              "text": "Eighteen years"
+            },
+            {
+              "id": "D",
+              "text": "Twenty years"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": 2,
+          "text": "When did Mr Hill first notice the mysterious bookshop?",
+          "options": [
+            {
+              "id": "A",
+              "text": "At 9:00 p.m."
+            },
+            {
+              "id": "B",
+              "text": "At 9:30 p.m."
+            },
+            {
+              "id": "C",
+              "text": "At 10:00 p.m."
+            },
+            {
+              "id": "D",
+              "text": "At 10:30 p.m."
+            }
+          ],
+          "answer": "D"
+        },
+        {
+          "id": 3,
+          "text": "Where exactly did the bookshop appear?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Opposite the bank"
+            },
+            {
+              "id": "B",
+              "text": "Between the bakery and the old cinema"
+            },
+            {
+              "id": "C",
+              "text": "Behind the school"
+            },
+            {
+              "id": "D",
+              "text": "Near the town hall"
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": 4,
+          "text": "What was the most noticeable part of the woman's appearance?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A bright red scarf"
+            },
+            {
+              "id": "B",
+              "text": "A green winter coat"
+            },
+            {
+              "id": "C",
+              "text": "An unusual black hat"
+            },
+            {
+              "id": "D",
+              "text": "A pair of blue gloves"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": 5,
+          "text": "Why did Mr Hill find the woman's presence particularly strange?",
+          "options": [
+            {
+              "id": "A",
+              "text": "She was standing in a place where the snow had melted."
+            },
+            {
+              "id": "B",
+              "text": "Her clothes were completely dry although it was snowing."
+            },
+            {
+              "id": "C",
+              "text": "The fresh snow around her showed no signs that anyone had walked there."
+            },
+            {
+              "id": "D",
+              "text": "The woman seemed to disappear every time someone looked at her."
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": 6,
+          "text": "Who was the first person Mr Hill told about the incident?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Someone who lived nearby"
+            },
+            {
+              "id": "B",
+              "text": "A police officer"
+            },
+            {
+              "id": "C",
+              "text": "A member of his family"
+            },
+            {
+              "id": "D",
+              "text": "A newspaper reporter"
+            }
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    "L3": {
+      "type": "short_answer_profile",
+      "title": "The Mystery Witness Profile",
+      "instructions": "Listen to a police interview with a teenage witness. Complete the witness profile. Write ONE word or ONE number in each gap.",
+      "audio": "assets/audio/listening/03_emma_witness_profile.wav",
+      "fields": [
+        {
+          "id": 1,
+          "label": "Witness’s first name",
+          "answer": "Emma"
+        },
+        {
+          "id": 2,
+          "label": "Witness’s age",
+          "answer": "15"
+        },
+        {
+          "id": 3,
+          "label": "Town of residence",
+          "answer": "Winterbrook"
+        },
+        {
+          "id": 4,
+          "label": "Brother’s first name",
+          "answer": "Leo"
+        },
+        {
+          "id": 5,
+          "label": "Colour of brother’s coat",
+          "answer": "green"
+        },
+        {
+          "id": 6,
+          "label": "Location of the accident: Old ___",
+          "answer": "bridge"
+        }
+      ]
+    },
+    "R1": {
+      "type": "true_false_not_stated",
+      "title": "The Bookshop That Knew Tomorrow",
+      "instructions": "Read the story. Decide whether each statement is TRUE, FALSE or NOT STATED.",
+      "story_markdown_path": "content/READING_STORY.md",
+      "statements": [
+        {
+          "id": 1,
+          "text": "Emma and Leo were returning home from the Christmas market.",
+          "answer": "TRUE"
+        },
+        {
+          "id": 2,
+          "text": "The mysterious bookshop appeared next to the town library.",
+          "answer": "FALSE"
+        },
+        {
+          "id": 3,
+          "text": "All the clocks inside the bookshop showed the same time.",
+          "answer": "FALSE"
+        },
+        {
+          "id": 4,
+          "text": "The book predicted that a black dog would escape at 11:46 p.m.",
+          "answer": "TRUE"
+        },
+        {
+          "id": 5,
+          "text": "Emma called her mother before the third prediction came true.",
+          "answer": "NOT STATED"
+        },
+        {
+          "id": 6,
+          "text": "Leo was wearing a green winter coat.",
+          "answer": "TRUE"
+        },
+        {
+          "id": 7,
+          "text": "The old wooden bridge had been built fifty years earlier.",
+          "answer": "NOT STATED"
+        },
+        {
+          "id": 8,
+          "text": "Emma helped Leo and the black dog escape from the dangerous bridge.",
+          "answer": "TRUE"
+        },
+        {
+          "id": 9,
+          "text": "The photograph on Emma's phone still showed the bookshop the following morning.",
+          "answer": "FALSE"
+        },
+        {
+          "id": 10,
+          "text": "Another resident of Winterbrook had found a similar mysterious book.",
+          "answer": "NOT STATED"
+        }
+      ]
+    },
+    "G1": {
+      "type": "grammar_open_cloze",
+      "title": "The Christmas Mystery",
+      "instructions": "Transform the words given in CAPITAL LETTERS so that they fit grammatically. Write ONE appropriate form in each gap.",
+      "sections": [
+        {
+          "title": "The Strange Shop",
+          "items": [
+            {
+              "id": 1,
+              "sentence": "Winterbrook usually (1) __________ peaceful in December.",
+              "cue": "LOOK",
+              "answer": "looks"
+            },
+            {
+              "id": 2,
+              "sentence": "Every year, the town's main square (2) __________ with hundreds of colourful Christmas lights.",
+              "cue": "DECORATE",
+              "answer": "is decorated"
+            },
+            {
+              "id": 3,
+              "sentence": "Last Christmas Eve, Emma and her younger brother Leo (3) __________ home when they noticed an unusual shop.",
+              "cue": "WALK",
+              "answer": "were walking"
+            },
+            {
+              "id": 4,
+              "sentence": "At first, they (4) __________ the building.",
+              "cue": "NOT RECOGNISE",
+              "answer": "did not recognise"
+            },
+            {
+              "id": 5,
+              "sentence": "There (5) __________ dozens of clocks inside the shop.",
+              "cue": "BE",
+              "answer": "were"
+            },
+            {
+              "id": 6,
+              "sentence": "The (6) __________ page of a mysterious book contained a strange prediction.",
+              "cue": "ONE",
+              "answer": "first"
+            },
+            {
+              "id": 7,
+              "sentence": "Emma (7) __________ the book and started reading.",
+              "cue": "OPEN",
+              "answer": "opened"
+            },
+            {
+              "id": 8,
+              "sentence": "Leo was much (8) __________ than Emma, so he was especially frightened.",
+              "cue": "YOUNG",
+              "answer": "younger"
+            },
+            {
+              "id": 9,
+              "sentence": "The strange message (9) __________ in silver letters.",
+              "cue": "WRITE",
+              "answer": "was written"
+            },
+            {
+              "id": 10,
+              "sentence": "Emma quickly put the book into (10) __________ backpack.",
+              "cue": "SHE",
+              "answer": "her"
+            }
+          ]
+        },
+        {
+          "title": "The Dangerous Bridge",
+          "items": [
+            {
+              "id": 11,
+              "sentence": "Outside, several (11) __________ were playing in the snow.",
+              "cue": "CHILD",
+              "answer": "children"
+            },
+            {
+              "id": 12,
+              "sentence": "Suddenly, the street (12) __________ completely dark.",
+              "cue": "BECOME",
+              "answer": "became"
+            },
+            {
+              "id": 13,
+              "sentence": "\"Look! The dog (13) __________ towards the bridge!\" Leo shouted.",
+              "cue": "RUN",
+              "answer": "is running"
+            },
+            {
+              "id": 14,
+              "sentence": "Emma (14) __________ her brother to follow the animal.",
+              "cue": "NOT WANT",
+              "answer": "did not want"
+            },
+            {
+              "id": 15,
+              "sentence": "While Emma (15) __________ Leo, the wooden boards started to break.",
+              "cue": "HELP",
+              "answer": "was helping"
+            },
+            {
+              "id": 16,
+              "sentence": "\"If we (16) __________ quickly, we will save the dog!\" Emma shouted.",
+              "cue": "MOVE",
+              "answer": "move"
+            },
+            {
+              "id": 17,
+              "sentence": "\"Don't worry. We (17) __________ safe soon!\" Leo replied.",
+              "cue": "BE",
+              "answer": "will be"
+            },
+            {
+              "id": 18,
+              "sentence": "It was the (18) __________ moment of the night.",
+              "cue": "DANGEROUS",
+              "answer": "most dangerous"
+            },
+            {
+              "id": 19,
+              "sentence": "Emma has never (19) __________ that Christmas Eve.",
+              "cue": "FORGET",
+              "answer": "forgotten"
+            },
+            {
+              "id": 20,
+              "sentence": "\"If I (20) __________ you, I would never go near that bridge again,\" her friend said.",
+              "cue": "BE",
+              "answer": "were"
+            }
+          ]
+        }
+      ]
+    },
+    "V1": {
+      "type": "word_formation",
+      "title": "The Magic of Christmas",
+      "instructions": "Transform the words in CAPITAL LETTERS to form new words that fit the text.",
+      "items": [
+        {
+          "id": 1,
+          "sentence": "Winterbrook was a small town with a (1) __________ Christmas atmosphere.",
+          "cue": "MAGIC",
+          "answer": "magical"
+        },
+        {
+          "id": 2,
+          "sentence": "However, something (2) __________ happened on Christmas Eve.",
+          "cue": "USUAL",
+          "answer": "unusual"
+        },
+        {
+          "id": 3,
+          "sentence": "A small bookshop appeared between two old buildings. Its windows were full of (3) __________ objects.",
+          "cue": "MYSTERY",
+          "answer": "mysterious"
+        },
+        {
+          "id": 4,
+          "sentence": "Emma felt a mixture of fear and (4) __________ when she entered the shop.",
+          "cue": "EXCITE",
+          "answer": "excitement"
+        },
+        {
+          "id": 5,
+          "sentence": "She wanted to find an (5) __________ for the strange events.",
+          "cue": "EXPLAIN",
+          "answer": "explanation"
+        },
+        {
+          "id": 6,
+          "sentence": "Later that night, Emma and Leo found themselves in a (6) __________ situation near the old bridge.",
+          "cue": "DANGER",
+          "answer": "dangerous"
+        },
+        {
+          "id": 7,
+          "sentence": "Emma moved (7) __________ towards her brother.",
+          "cue": "CARE",
+          "answer": "carefully"
+        },
+        {
+          "id": 8,
+          "sentence": "Her quick (8) __________ saved them from falling into the river.",
+          "cue": "DECIDE",
+          "answer": "decision"
+        },
+        {
+          "id": 9,
+          "sentence": "She realised that even small actions could make a big (9) __________.",
+          "cue": "DIFFER",
+          "answer": "difference"
+        },
+        {
+          "id": 10,
+          "sentence": "The mysterious experience made Emma feel more (10) __________ about the future.",
+          "cue": "HOPE",
+          "answer": "hopeful"
+        }
+      ]
+    },
+    "S1": {
+      "type": "speaking_interview",
+      "title": "Christmas Interview",
+      "instructions": "Imagine that you are taking part in a Christmas radio programme. Answer six questions in complete sentences. You have 40 seconds per question.",
+      "questions": [
+        {
+          "id": 1,
+          "text": "How do you usually celebrate Christmas or New Year with your family?",
+          "time_limit_seconds": 40
+        },
+        {
+          "id": 2,
+          "text": "What is your favourite winter holiday tradition, and why do you enjoy it?",
+          "time_limit_seconds": 40
+        },
+        {
+          "id": 3,
+          "text": "Do you think people should believe in mysterious stories? Why or why not?",
+          "time_limit_seconds": 40
+        },
+        {
+          "id": 4,
+          "text": "Would you enter an unusual shop if it suddenly appeared in your town? Why or why not?",
+          "time_limit_seconds": 40
+        },
+        {
+          "id": 5,
+          "text": "Do you think people can change their future through their decisions? Explain your opinion.",
+          "time_limit_seconds": 40
+        },
+        {
+          "id": 6,
+          "text": "If you found a book that could predict tomorrow, would you want to read it? Why or why not?",
+          "time_limit_seconds": 40
+        }
+      ],
+      "grading": "teacher_or_self"
+    },
+    "S2": {
+      "type": "speaking_monologue",
+      "title": "The Magic of Christmas",
+      "instructions": "You have 1.5 minutes to prepare and up to 2 minutes to speak. Give 10–12 sentences, including a short introduction and conclusion.",
+      "plan": [
+        "Why Christmas is considered a magical time of year.",
+        "What Christmas traditions you enjoy and why.",
+        "Whether you believe mysterious or unexplained events can happen.",
+        "What you would do if you experienced something mysterious on Christmas Eve."
+      ],
+      "prep_seconds": 90,
+      "speaking_seconds": 120,
+      "grading": "teacher_or_self"
+    }
+  }
+}
